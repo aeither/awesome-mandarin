@@ -25,6 +25,8 @@
 
 *Open in browser. No account. No install.*
 
+- [HSK Studio](https://hsk.fulinlabs.com/) — Paste any Chinese text, tap a word for pinyin, meaning and audio, save it and review with spaced repetition. 36 graded HSK 1–4 stories, word games, Anki/Pleco export. Free, no account. *(Disclosure: built by the maintainer of this list.)*
+- [Free Chinese Text Tools](https://hsk.fulinlabs.com/tools/chinese) — [Text analyzer](https://hsk.fulinlabs.com/tools/chinese/text-analyzer) (unknown words vs. your saved list), [HSK 3.0 level checker](https://hsk.fulinlabs.com/tools/chinese/hsk-level-checker), [HSK word lookup](https://hsk.fulinlabs.com/tools/chinese/hsk-word-lookup), pinyin converter and more.
 - [Pinyin Annotator](https://ordinarymantrying.com/tools/pinyin-annotator.html) — Paste any Chinese text → pinyin above every character instantly. Tone color-coding, HSK level highlight, 2,500+ char dictionary. All levels. · [GitHub](https://github.com/daligao/pinyin-annotator)
 - [HSK Text Analyzer — 中文难度检测](https://ordinarymantrying.com/tools/hsk-text-analyzer.html) — Paste any Chinese text; every word color-coded by HSK 1–6 level. Comprehension % per level, pinyin + English on hover, unknown word export. ~1,500-word dictionary. No login. · [GitHub](https://github.com/daligao/hsk-text-analyzer)
 - [Chinese Reading Lab](https://ordinarymantrying.com/tools/chinese-reading-lab.html) — 10 real historical decisions (Mandela, Jobs, Musk, Buffett…) told in Chinese. Click vocab for pinyin popup. HSK4–6. · [GitHub](https://github.com/daligao/chinese-reading-lab)
@@ -59,6 +61,7 @@
 
 ## 📰 Reading
 
+- [HSK Studio Reader](https://hsk.fulinlabs.com/) — Turn any article you paste into tap-to-look-up reading practice, plus graded HSK 1–4 stories.
 - [Du Chinese](https://duchinese.net) — Graded readers from beginner to advanced. Free tier available.
 - [Mandarin Bean](https://mandarinbean.com/category/beginner/) — Short graded passages with audio.
 - [HSK Reading](https://hskreading.com) — Practice passages organized by HSK level.
